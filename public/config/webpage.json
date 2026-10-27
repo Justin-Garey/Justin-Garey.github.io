@@ -72,6 +72,14 @@
                 "title": "Blogs",
                 "items": [
                     {
+                        "title": "Pico Ducky",
+                        "date": "2026-10-28",
+                        "tags": ["Raspberry Pi", "Microcontroller", "Hacking", "Electronics"],
+                        "description": "My experience turning a Raspberry Pi Pico into a USB Rubber Ducky device, what it is, what I did with it, and what I would do next.",
+                        "link": "/blog/pico-pi-rubber-ducky",
+                        "linkSrc": "https://justin-garey-public-storage.s3.us-east-2.amazonaws.com/Blogs/pico-pi-rubber-ducky.md"
+                    },
+                    {
                         "title": "Microcontroller Exploration 1: Toggle an LED",
                         "date": "2026-08-21",
                         "tags": ["IoT", "Wireless", "Microcontroller", "Electronics", "ESP", "Web"],
