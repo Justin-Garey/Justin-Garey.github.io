@@ -72,6 +72,14 @@
                 "title": "Blogs",
                 "items": [
                     {
+                        "title": "Microcontroller Exploration 2: Toggle LED With a Transistor",
+                        "date": "2026-11-20",
+                        "tags": ["Raspberry Pi", "Microcontroller", "Electronics"],
+                        "description": "A first step towards building the cooling system for my NAS, I use a transistor to control an LED with a Raspberry Pi Pico.",
+                        "link": "/blog/microcontroller-exploration-2",
+                        "linkSrc": "https://justin-garey-public-storage.s3.us-east-2.amazonaws.com/Blogs/microcontroller-exploration-2.md"
+                    },
+                    {
                         "title": "Pico Ducky",
                         "date": "2026-10-28",
                         "tags": ["Raspberry Pi", "Microcontroller", "Hacking", "Electronics"],

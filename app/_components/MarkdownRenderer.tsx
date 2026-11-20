@@ -39,6 +39,17 @@ function HandlePTags(props: any) {
     else if (props.children.type && props.children.type == 'img') {
         return <MarkdownImageRenderer {...(props.children.props)} />;
     }
+    else if (props.children.type && props.children.type === 'a') {
+        // Check if link contains an image
+        if (props.children.props.children && props.children.props.children.type === 'img') {
+            return (
+                <a {...(props.children.props)} target="_blank" rel="noopener noreferrer">
+                    <MarkdownImageRenderer {...(props.children.props.children.props)} />
+                </a>
+            );
+        }
+        return <a {...(props.children.props)} />;
+    }
     else if (props.children.type && props.children.type === 'code' || 
              (Array.isArray(props.children) && props.children.some((child: any) => child?.type === 'code'))) {
         const modifiedChildren = React.Children.map(props.children, (child: any) => {
