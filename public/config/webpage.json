@@ -5,11 +5,11 @@
         "cards": [
             {
                 "title": "About Me",
-                "content": "I have a computer science background and currently am performing research and development on 5G software and computer networking software. I've been able to work on full stack applications and I love to continue learning. Outside of my professional experience, I host my own HomeLab and make use of some AWS infrastructure."
+                "content": "I like to touch everything across the software stack including frontend development, cloud infrastructure, and embedded systems. Right now I'm building a full-stack web application for a billiards business using React and AWS where I get to create something that actually has use for real people. I've also done deeper systems work with 5G software at NASA (including Lunar communications where I actually looked at putting 5G on the moon), and software defined networking.\n\nI love to learn and build outside of work too. I host my own HomeLab, build websites, and experiment with microcontrollers as I create my own smart devices. When I'm not at my desk, I'm probably out running or hiking. Lately my runs have slowed down a bit as I become ever more interested in being able to name the plants that I pass by. I can recognize and name nearly 70 flowering plants now!"
             },
             {
                 "title": "Technical Skills",
-                "content": "I have professional experience in frontend development, open source 5G R&D, working with software defined radios, and with software defined networking.\n\nOutside work, my hobby projects make use of cloud infrastructure with AWS, docker containerization of HomeLab applications, full stack web development with React, Vite, Tailwind CSS, and TypeScript, and mini projects on anything the seems interesting.\n\nI have programming experience in multiple languages from functional languages like Haskell and OCaml to languages like Rust and Go. Most of my personal and professional experience uses Python, C, C++, JS, TS, and Bash."
+                "content": "I have experience building full-stack web applications with React, TypeScript, Tailwind CSS, and Next.js; cloud infrastructure with AWS; containerization with Docker, Docker Compose, and Proxmox; networking systems with 5G, SDR, and SDN applications; and embedded systems with microcontrollers and IoT applications.\n\nI have programming experience in multiple languages from functional languages like Haskell and OCaml to languages like Rust and Go. Most of my personal and professional experience uses Python, C, C++, JS, TS, and Bash."
             }
         ],
         "skills": {
