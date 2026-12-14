@@ -72,6 +72,14 @@
                 "title": "Blogs",
                 "items": [
                     {
+                        "title": "Microcontroller Exploration 3: Is it Hot in Here?",
+                        "date": "2026-12-14",
+                        "tags": ["Raspberry Pi", "Microcontroller", "Electronics"],
+                        "description": "I'm now able to take temperature measurements with the Raspberry Pi Pico using a thermistor and a voltage divider.",
+                        "link": "/blog/microcontroller-exploration-3",
+                        "linkSrc": "https://justin-garey-public-storage.s3.us-east-2.amazonaws.com/Blogs/microcontroller-exploration-3.md"
+                    },
+                    {
                         "title": "Microcontroller Exploration 2: Toggle LED With a Transistor",
                         "date": "2026-11-20",
                         "tags": ["Raspberry Pi", "Microcontroller", "Electronics"],
