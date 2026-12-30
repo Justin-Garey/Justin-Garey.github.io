@@ -72,6 +72,14 @@
                 "title": "Blogs",
                 "items": [
                     {
+                        "title": "Microcontroller Exploration 4: Temperature Reporting",
+                        "date": "2026-12-14",
+                        "tags": ["Raspberry Pi", "Microcontroller", "Electronics", "IoT", "Wireless", "Web"],
+                        "description": "Using the temperature measurements from a Raspberry Pi Pico W, I set up a webserver to report the temperature with metric logging and visualization in Home Assistant.",
+                        "link": "/blog/microcontroller-exploration-4",
+                        "linkSrc": "https://justin-garey-public-storage.s3.us-east-2.amazonaws.com/Blogs/microcontroller-exploration-4.md"
+                    },
+                    {
                         "title": "Microcontroller Exploration 3: Is it Hot in Here?",
                         "date": "2026-12-14",
                         "tags": ["Raspberry Pi", "Microcontroller", "Electronics"],
